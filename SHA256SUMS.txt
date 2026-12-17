@@ -1,0 +1,3 @@
+7033ea2c4a0d565b49b058a7645e30e017a28506fbb6ba561146a3361c5ce0f2  StormBench-demo.html
+48b35ba0f7005ada46e02408b0abc36fb3777f48fcffef2ae459937af75aec0e  StormBench-design.pdf
+6e4654ed4b422e56f3d619098c0e7ca8fe6d5ffeba8c41755fa749d03d49010b  StormBench-v1.0.0.zip
